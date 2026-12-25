@@ -4,6 +4,12 @@
 
 Before AI, I made hip-hop, organized local concerts, and worked with video. That’s where I learned to listen for a bad mix and notice when a cut breaks a scene. Those instincts still drive my engineering. A render can finish successfully and still deliver a shot I would never show an audience.
 
+## Current work: CEDR1C
+
+**CEDR1C · The Second Draft (December 2026).** I build local AI systems and measure how they recover, select programs and handle new inputs. In a paired study on two synthetic optimization problems, adding an engineering checklist to the prompt reduced zero-score selections from 10 to 4 across 24 runs. It is an internal development benchmark, and an earlier comparison that looked better was withdrawn because its budgets were unequal.
+
+[Film](https://cedr1c.app/#documentary) · [Methods and paired results](https://github.com/Lawrenceckingjr/cedr1c-portfolio/blob/main/docs/second-draft/METHODS.md) · [Public project portfolio](https://github.com/Lawrenceckingjr/cedr1c-portfolio)
+
 ## Technical capabilities
 
 | Capability | Evidence from my projects |
